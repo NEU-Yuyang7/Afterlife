@@ -1,0 +1,42 @@
+# ======================
+# Unity generated folders
+# ======================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# ======================
+# IDE / OS files
+# ======================
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# ======================
+# Unity meta cache
+# ======================
+sysinfo.txt
+
+# ======================
+# Crash reports
+# ======================
+crashlytics-build.properties
+
+# ======================
+# Build output
+# ======================
+*.apk
+*.aab
+*.exe
+*.app
+*.unitypackage
