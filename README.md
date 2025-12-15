@@ -9,6 +9,10 @@ This project is fully playable and designed for course submission, portfolio sho
 > **Note:** The project repository is named *CyberRunner*, while the final game release is titled **Afterlife**.
 
 ---
+Demo Video (Google Drive)
+Click the link below to watch the final demonstration video:
+https://drive.google.com/file/d/1gnQ5PgCYmTpRp6fHzzZGKrojyy9NK5wN/view?usp=drive_link
+---
 
 ## Gameplay Overview
 
